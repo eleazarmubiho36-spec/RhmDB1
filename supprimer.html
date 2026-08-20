@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>supprimer</title>
+    <link rel="stylesheet" href="supprimer.css">
+</head>
+<body>
+    <div class="fermer"><button id="ferme">X</button></div>
+   <div class="search">
+        <input type="text">
+        <button class="recherche"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512">
+	<path d="M0 0h512v512H0z" fill="none" />
+	<path fill="#3b3a5e" d="m479.6 399.716l-81.084-81.084l-62.368-25.767A175 175 0 0 0 368 192c0-97.047-78.953-176-176-176S16 94.953 16 192s78.953 176 176 176a175.03 175.03 0 0 0 101.619-32.377l25.7 62.2l81.081 81.088a56 56 0 1 0 79.2-79.195M48 192c0-79.4 64.6-144 144-144s144 64.6 144 144s-64.6 144-144 144S48 271.4 48 192m408.971 264.284a24.03 24.03 0 0 1-33.942 0l-76.572-76.572l-23.894-57.835l57.837 23.894l76.573 76.572a24.03 24.03 0 0 1-.002 33.941" />
+    </svg>
+        </button>
+        
+    </div>
+    <section>
+    <div class="listes">
+        <p class="modif">SUPPRIMER UN EMPLOYE</p>
+        <div class="liste" id="liste">
+                <div id="divone">
+                    <p>Nom & Post-nom</p>
+                </div>
+                <div id="divtwo">
+                    <p>Poste/Titre</p>
+                </div>
+                <div id="divthree">
+                    <p>Sexe</p>
+                </div>
+            
+        </div>
+        <ul id="list"></ul>
+    </div>
+    </section>
+    <div id="modal">
+        <div id="contenu">
+            <div class="conteneur">
+                <div class="contenu1">
+                    <p id="nomEmp"></p>
+                    <p id="prenomEmp"></p>
+                    <p id="matriculeEmp"></p>
+                    <p id="sexeEmp"></p>
+                    <p id="naissanceEmp"></p>
+                    <p id="adressEmp"></p>
+                </div>
+                <div class="contenu2">
+                    <p id="numEmp"></p>
+                    <p id="mailEmp"></p>
+                    <p id="posteEmp"></p>
+                    <p id="dateEmp"></p>
+                    <p id="salaireEmp"></p>
+                </div>
+            </div>
+            <div class="gestion">
+                <div>
+                    <button id="supprimer">SUPPRIMER</button>
+                </div>
+                <div>
+                    <button id="annuler">ANNULER</button>
+                </div>
+                
+                
+            </div>
+        </div>
+    </div>
+    <script src="db.js"></script>
+    <script src="supprimer.js"></script> 
+</body>
+</html>

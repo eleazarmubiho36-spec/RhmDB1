@@ -1,0 +1,80 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red;  */
+} 
+body{
+    width: 100%;
+    height: 99.5vh;
+    background-image: url("../pic/5adcb05c1a6832e436d03e6885d45d29.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(10px);
+}
+
+.navigation{
+    width: 25%;
+    height: 100%;
+    display: block;
+    align-items: right;
+    border: 1px solid white;
+    border-left: none;
+    padding: 5px;
+    box-shadow: 2px 2px 5px ;
+}
+.dash{
+    width: 100%;
+    height: 90%;
+    
+}
+.dash a{
+    width: 100%;
+    height: 10%;
+    font-size: 18px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;  
+    color: aquamarine;
+    border-radius:  0px 0px 15px 0px;
+    padding-left: 50px;
+    /* gap: 25px; */
+    border: 1px solid aquamarine;
+    box-shadow: 1px 5px 2px aquamarine;
+    text-decoration: none;
+    transition: transform 0.8s ease;
+
+}
+.dash a:hover{
+    border: 1px solid rgb(253, 255, 254);
+    box-shadow: 1px 5px 2px rgb(253, 253, 253);
+    transform: scale(1.1);
+    color: white;
+}
+.butt button{
+    width: 13%;
+    height: 100%;
+    background:transparent;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    border:1px solid white;
+}
+.butt button:hover{
+    background: red;
+    transition: ease 1s;
+    color: black;
+    border: none;
+}
+.butt{
+    width: 100%;
+    height: 4%;
+    display: flex;
+    justify-content: right;
+    padding-bottom: 5px;
+}

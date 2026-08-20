@@ -1,0 +1,192 @@
+*{
+    box-sizing: border-box;
+    /* border: 1px solid red;        */
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 100%;
+    height: 99.6vh;
+    background-image: url("../pic/5adcb05c1a6832e436d03e6885d45d29.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed ;
+    top: 0;
+    backdrop-filter: blur(5px);
+    display: flex;  
+}
+.icons{
+    width: 2%;
+    height: 55%;
+    
+    display: grid;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+}
+.icons svg{
+    width: 1.5rem;
+    height: 1.5rem;
+
+}
+.Histogramme{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Camembert{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.dashboard{
+    width: 90%;
+    height: 100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.dashboard1{
+    width: 50%;
+    height: 100%;
+}
+.dashboard2{
+    width: 50%;
+    height: 100%;
+}
+.detail1{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    font-weight: bold;
+
+    font-size: 15px;
+    color: rgb(11, 16, 92)
+}
+.detail2{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+    color: rgb(11, 16, 92);
+    font-weight: bold;
+    
+    font-size: 15px;
+}
+.one{
+    width: 45%;
+    height: 70%;
+    
+}
+.one div{
+    width: 100%;
+    height: 50%;
+    margin-bottom: 20px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+    background: transparent;
+    background: rgba(211, 211, 221, 0.384) ;
+    box-shadow: 1px 1px 2px black;
+}
+#total{
+    background: none;
+    border-radius: 0;
+    box-shadow: none;
+    display: flex;
+    justify-content: end;
+    padding-right: 3.5rem;
+    /* font-size: 25px; */
+    font-weight: bold;
+}
+.two div{
+    width: 100%;
+    height: 50%;
+    margin-bottom: 20px;
+    /* border: 1px solid black; */
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-top: 10px;
+    backdrop-filter: blur(15px);
+    background: transparent;
+    background: rgba(211, 211, 221, 0.384) ;
+    box-shadow: 1px 1px 2px black;
+}
+.two{
+    width: 45%;
+    height: 70%;
+}
+section{
+    width: 100%;
+    height: 20%;
+    border: 1px solid red;
+}
+.dashboard svg{
+    width: 1.5rem;
+    height: 1.5rem;
+}
+#presence{
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+#absence{
+    border: none;
+    background: none;
+    box-shadow: none;
+    backdrop-filter: none;
+}
+#cong{
+   border: none;
+    background: none;
+    box-shadow: none; 
+}
+#retard{
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+@media (max-width:768px) {
+    body{
+        width: 100%;
+        height: 99vh;
+        background-attachment: fixed;
+        backdrop-filter: blur(5px);
+    }
+    .icons{
+        width: 5%;
+        height: 30vh;
+        position: fixed;
+        top: 0;
+    }
+    .icons svg{
+    width: 1rem;
+    height: 1rem;
+}
+.dashboard{
+    width: 95%;
+    height: auto;
+    /* height: 100%; */
+    display:block;
+    
+}
+.dashboard1{
+    width: 100%;
+    height: 60vh;
+}
+.dashboard2{
+    width: 100%;
+    height: 60vh;
+}
+}

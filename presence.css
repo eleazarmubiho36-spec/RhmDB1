@@ -1,0 +1,314 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     /* border: 1px solid red;      */
+} 
+body{
+    width: 100%;
+    height: 99.5vh;
+    background-image: url("../pic/5adcb05c1a6832e436d03e6885d45d29.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(30px);
+}
+.btn{
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+.btn button{
+    width: 3.1%;
+    height: 1.5rem;
+    color: white;
+    /* font-weight: bold; */
+    font-size: 18px;
+    background: transparent;
+    border: 1px solid white;
+}
+.btn button:hover{
+    background-color: red;
+    transition: ease 2s;
+    border: none;
+}
+.date{
+    width: 25%;
+    height: 3rem;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 5px;
+    color: white;
+    background: rgba(230, 223, 223, 0.24);
+    box-shadow:  2px 2px 20px 3px rgb(44, 54, 87);
+    border: 1px solid rgba(255, 255, 255, 0.445);
+    border-radius: 5px;
+    margin: 5px;
+    /* border: 1px solid white; */
+    padding: 5px;
+    
+}
+.date input{
+    width: 65%;
+    height: 1.8rem;
+    text-align: center;
+    font-size: 18px;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    
+}
+.search{
+    width: 25%;
+    height: 2.5rem;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: rgba(230, 223, 223, 0.24);
+    /* box-shadow:  2px 2px 20px 3px rgb(44, 54, 87); */
+    border: 1px solid rgba(255, 255, 255, 0.445);
+}
+.search button{
+    background: transparent;
+    border: none;
+
+}
+.search input{
+    width: 65%;
+    height: 2rem;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    outline: none;
+}
+input::placeholder{
+    color: rgba(255, 255, 255, 0.514);
+}
+section{
+    width: 100%;
+    height: 70%;
+    display: flex;
+}
+.listes{
+    width: 60%;
+    height: 100%;
+    padding: 5px;
+    margin: 5px;
+    /* border: 1px solid white; */
+    border-radius: 15px;
+    background: rgb(244, 242, 248);
+    background: transparent; 
+    list-style: none;
+    box-shadow:  2px 2px 20px 3px rgb(44, 54, 87);
+    display: block;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.445);
+}
+.listes p{
+    width: 99.5%;
+    height: 2rem;
+    /* border: 1px solid white;  */
+    border-radius: 15px;
+    padding-top: 5px;
+    font-size: 16px;
+    /* font-weight: bold; */
+    
+    /* text-align: center; */
+    /* background-color: rgba(252, 250, 248, 0.288);
+    box-shadow: 1px 1px 1px rgba(255, 255, 255, 0.555); */
+}
+.specifique{
+    width: 40%;
+    height: 100%;
+}
+#tit {
+    font-size: 18px;
+    /* font-weight: bold; */
+    text-align: center;
+}
+.liste{
+    width: 98%;
+    height: 90%;
+    /* padding-top: 30px;
+    margin-top: 10px; */
+    padding-left: 80px;
+    display: block;
+    background: transparent;
+    /* background-color: rgba(252, 250, 248, 0.288); */
+    /* box-shadow: 1px 1px 1px rgba(255, 255, 255, 0.575); */
+    /* border-radius:12px; */
+
+}
+.liste li {
+    width: 100%;
+    /* text-transform: uppercase; */
+    color: rgb(240, 240, 245);
+    display: flex;
+    /* gap: 150px; */
+    
+    list-style: none;
+}
+.specifique{
+    width: 37%;
+    height: 100%;
+    margin-left: 17px;
+    border-radius: 15px;
+    box-shadow:  2px 2px 20px 3px rgb(44, 54, 87);
+    border: 1px solid rgba(255, 255, 255, 0.445);
+
+}
+.troisieme{
+    width: 100%;
+    height: 60%;
+    display: flex;
+    justify-content: center;
+}
+.calendrier{
+    width:80%;
+    height: 100%;
+    background: transparent;
+    background-color: rgba(252, 250, 248, 0.288);
+    /* box-shadow: 1px 1px 1px rgba(255, 255, 255, 0.575); */
+    border-radius:12px;
+    margin-top: 10px;
+    padding:15px;
+    font-family:Arial,sans-serif;
+}
+
+.entete{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+.entete span{
+    cursor:pointer;
+    /* font-size:10px; */
+    font-weight:bold;
+}
+.entete h3{
+    font-size: 15px;
+}
+.jours{
+    width: 100%;
+    height: 8%;
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:10px;
+    text-align:center;
+    font-weight: bold;
+
+}
+.dates{
+    width: 100%;
+    height: 70%;
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:4px;
+    text-align:center;
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    align-items: center;
+}
+
+.jours div{
+    font-weight:bold;
+    color:#181717;
+    font-size: 15px;
+}
+
+.dates div{
+    padding:3px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.dates div:hover{
+    background:#190df0;
+    color:rgb(37, 35, 35);
+}
+
+.aujourdhui{
+    background:#4f46e5;
+    color:white;
+}
+.deuxieme{
+    width: 100%;
+    height: 33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;   
+    
+}
+.birthday{
+    width: 39%;
+    height: 80%;
+    background: transparent;
+    background-color: rgba(252, 250, 248, 0.288);
+    /* box-shadow: 1px 1px 1px rgba(255, 255, 255, 0.575); */
+    border-radius:12px;
+}
+.recap{
+    width: 39%;
+    height: 80%;
+    background: transparent;
+    background-color: rgba(252, 250, 248, 0.288);
+    /* box-shadow: 1px 1px 1px rgba(255, 255, 255, 0.575); */
+    border-radius:12px;
+}
+
+#modal{
+    width: 60%;
+    height: 70%;
+    /* border: 1px solid; */
+    position:fixed;
+    display: none;
+    
+    /* display: flex; */
+    /* padding: 20rem; */
+    justify-content: center;
+    align-items: end;
+}
+.all{
+    width: 30%;
+    height: 25%;
+    padding-top: 15px;
+    padding-left: 10px;
+    /* border: 1px solid white; */
+    background: rgba(255, 255, 255, 0.521);
+    border-radius: 10px;
+    
+}
+
+.but{
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+#modal button{
+    width: 40%;
+    height: 1.5rem;
+    border-radius: 5px;
+}
+.recap{
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+.recap p{
+    height: 2rem;
+    border-top: 1px solid;
+    
+}

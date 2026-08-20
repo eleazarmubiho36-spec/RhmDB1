@@ -1,0 +1,112 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red;   */
+}
+body{
+    width: 100%;
+    height: 99.6vh;
+    background-image: url("../pic/5adcb05c1a6832e436d03e6885d45d29.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    backdrop-filter: blur(30px);
+}
+.btn{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+.btn button{
+    width: 3.5%;
+    height: 3vh;
+    background: transparent;
+    color: white;
+    font-size: 18px;
+    /* font-weight: bold; */
+    border: 1px solid white;
+}
+.btn button:hover{
+    background-color: red;
+    border: none;
+    transition: ease 1s;
+}
+.search{
+    width: 100%;
+    height: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+}
+.search input{
+    width: 20%;
+    height: 55%;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: transparent;
+    border: 2px solid ;
+}
+.search button{
+    width: 2%;
+    height: 50%;
+    background-color: transparent;
+    border: none;
+}
+
+section{
+    width: 100%;
+    height: 87%;
+    display: flex;
+    justify-content: center;
+    
+}
+.listes{
+    width: 65%;
+    height: 80%;
+    border-radius: 15px;
+    background: rgb(244, 242, 248);
+    background: transparent; 
+    list-style: none;
+    box-shadow:  2px 2px 20px 3px rgb(44, 54, 87);
+    border: 1px solid rgba(255, 255, 255, 0.445);
+    
+}
+.listes li{
+    
+    /* padding-top: 10px; */
+    display: flex;
+    /* justify-content: space-evenly; */
+}
+.modif{
+    text-align: center;
+    
+}
+.listes p{
+    height: 7%;
+    padding-top: 5px;
+    /* text-align: center; */
+    font-weight: bold;
+    font-size: 16px;
+    /* border-bottom: 2px solid white; */
+    
+}
+.liste{
+    width: 99%;
+    display: flex;
+    margin: 5px;
+    justify-content: center;
+}
+.liste div{
+    width: 30%;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.445);
+    
+}
+#divone{
+    width: 40%;
+}
+

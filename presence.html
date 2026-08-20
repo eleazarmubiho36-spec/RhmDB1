@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>presence</title>
+    <link rel="stylesheet" href="presence.css">
+</head>
+<body>
+    <div class="btn">
+    <a href="navigation.html"><svg xmlns="http://www.w3.org/2000/svg" width="1.5rem" height="1.5rem" viewBox="0 0 48 48">
+	<path d="M0 0h48v48H0z" fill="none" />
+	<path fill="none" stroke="#FFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M7.95 11.95h32m-32 12h32m-32 12h32" />
+    </svg>
+    </a>
+    <button id="ferme">X</button>
+    </div>
+    <div class="date">
+    <p>Selection Date:</p>
+    <input type="date">
+    </div>
+    <div class="search">
+        <button class="recherche"><svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 512 512">
+	<path d="M0 0h512v512H0z" fill="none" />
+	<path fill="#3b3a5e" d="m479.6 399.716l-81.084-81.084l-62.368-25.767A175 175 0 0 0 368 192c0-97.047-78.953-176-176-176S16 94.953 16 192s78.953 176 176 176a175.03 175.03 0 0 0 101.619-32.377l25.7 62.2l81.081 81.088a56 56 0 1 0 79.2-79.195M48 192c0-79.4 64.6-144 144-144s144 64.6 144 144s-64.6 144-144 144S48 271.4 48 192m408.971 264.284a24.03 24.03 0 0 1-33.942 0l-76.572-76.572l-23.894-57.835l57.837 23.894l76.573 76.572a24.03 24.03 0 0 1-.002 33.941" />
+    </svg>
+        </button>
+        <input type="text" placeholder="Rechercher Employés">
+        
+    </div>
+    <section>
+    <div class="listes">
+        <p id="tit">LISTE PRESENCE DES EMPLOYES</p>
+        <div class="liste" id="liste">
+            <ul id="list"></ul>
+        </div>
+    </div>
+    <div id="modal">
+        <div class="all">
+        <label>
+            <input type="radio" name="presence" value="present">Présent
+        </label><br>
+        <label >
+            <input type="radio" name="presence" value="absent">Abscent
+        </label><br>
+        <label >
+            <input type="radio" name="presence" value="conge">Congé
+        </label>
+        <br><br>
+        <div class="but">
+        <button id="enregistrerpresence">Enregistrer</button>
+        <button id="annuler">Annuler</button>
+        </div>
+        </div>
+    </div>
+    <div class="specifique">
+        <div class="deuxieme">
+            <div class="birthday"></div>
+            <div class="recap">
+                <p>Présents______: <span id="presents">0</span></p>
+                <p>Absents_______: <span id="absents">0</span></p>
+                <p>congé_________: <span id="conges">0</span></p>
+            </div>
+        </div>
+        <div class="troisieme">
+            
+            <div class="calendrier">
+                <div class="entete">
+                    <span id="precedent">←</span>
+                    <h3 id="mois"></h3>
+                    <span id="suivant">→</span>
+                </div>
+                <div class="jours">
+                    <div>Lu</div>
+                    <div>Ma</div>
+                    <div>Me</div>
+                    <div>Je</div>
+                    <div>Ve</div>
+                    <div>Sa</div>
+                    <div>Di</div>
+                </div>
+                <div class="dates" id="dates"></div>
+            </div>
+        </div>
+    </div>
+    </section>
+    <script src="db.js"></script>
+    <script src="presence.js"></script>
+</body>
+</html>
